@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Writing Button and Link Labels for Directory Listing Cards</title><meta name="description" content="How to word the Call, Directions and Website buttons on directory listing cards so visitors know what each tap does, even when listing data is missing."><link rel="canonical" href="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/write-button-labels-for-directory-listing-cards/">
+<meta property="og:type" content="website"><meta property="og:title" content="Writing Button and Link Labels for Directory Listing Cards"><meta property="og:description" content="How to word the Call, Directions and Website buttons on directory listing cards so visitors know what each tap does, even when listing data is missing."><meta property="og:url" content="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/write-button-labels-for-directory-listing-cards/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ea580c'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='white'%3E1C%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#111827;--accent:#ea580c;--soft:#fff4ec;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Writing Button and Link Labels for Directory Listing Cards", "description": "How to word the Call, Directions and Website buttons on directory listing cards so visitors know what each tap does, even when listing data is missing.", "datePublished": "2026-12-08", "mainEntityOfPage": "https://sbdmarketing.github.io/1clickdirectorybuilder/articles/write-button-labels-for-directory-listing-cards/", "author": {"@type": "Organization", "name": "1 Click Directory Builder"}, "publisher": {"@type": "Organization", "name": "1 Click Directory Builder"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">1C</span>Directory Design and Copy Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Directory Design and Copy Notes</a></div><h1>Writing Button and Link Labels for Directory Listing Cards</h1>
+<div class="byline">1 Click Directory Builder · December 8, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#say-what-happens-when-the-button-is-pressed">Say what happens when the button is pressed</a></li><li><a href="#use-the-same-words-for-the-same-action-everywhere">Use the same words for the same action everywhere</a></li><li><a href="#keep-labels-short-enough-for-a-phone">Keep labels short enough for a phone</a></li><li><a href="#handle-missing-data-honestly">Handle missing data honestly</a></li><li><a href="#be-clear-about-links-that-leave-your-site">Be clear about links that leave your site</a></li><li><a href="#check-the-labels-with-real-tasks">Check the labels with real tasks</a></li><li><a href="#questions-about-directory-button-labels">Questions about directory button labels</a></li></ol></nav>
+<p>A listing card has very little room for words. There is the business name, maybe a rating, a short line about what the business does and then a couple of buttons. Those buttons are where a visitor decides to act, and the words on them get less thought than almost anything else on the site. Plenty of directories ship with whatever the template said: "Learn more", "Details" or "Click here".</p>
+<p>Button text is small, but people read it with intent. Someone scrolling a list of plumbers at eleven at night is scanning for the word "Call", and if the card says "Contact" they have to stop and guess what happens next. This article covers how to choose those words, how to keep them consistent across thousands of cards and what to do when a listing is missing the data a button needs.</p>
+<h2 id="say-what-happens-when-the-button-is-pressed">Say what happens when the button is pressed</h2>
+<p>The best label describes the result of the tap. "Call" opens the phone dialer. "Get directions" opens a map app. "Visit website" leaves your site. Each one sets an expectation that the next screen will meet.</p>
+<p>Vague labels break that promise. "Learn more" could open the business's page on your directory, their own website or a popup. "Contact" could mean a phone call, an email or your contact form. When a label could mean several things, people hesitate or skip the button.</p>
+<p>A simple test: read the label on its own and ask what you would expect after tapping. If you're not sure, rewrite it.</p>
+<h2 id="use-the-same-words-for-the-same-action-everywhere">Use the same words for the same action everywhere</h2>
+<p>A directory repeats one card design on every city and category page, so a label choice gets made once and shown thousands of times. Pick one word per action and keep it on cards, on the single business page and in map popups.</p>
+<p>A short list kept in your notes is enough:</p>
+<ul><li>"Call" for a phone link, with the number visible beside it on wider screens</li><li>"Get directions" for a link to a map app</li><li>"Visit website" for an outbound link to the business's own site</li><li>"View details" for a link to the listing page on your directory</li></ul>
+<p>Mixing "Website", "Visit site" and "Go to website" across templates looks careless and makes people wonder whether the buttons do different things. Filter labels and badges follow the same rule. If the filter says "Open now", the badge on the card should say "Open now" too, and never "Currently open".</p>
+<h2 id="keep-labels-short-enough-for-a-phone">Keep labels short enough for a phone</h2>
+<p>Most directory visitors arrive on a phone, and a card on a narrow screen gives each button maybe a third of the width. Two words fit comfortably. Four words wrap onto a second line or get cut off with an ellipsis, and a cut-off label is worse than a short one.</p>
+<p>Verbs carry most of the meaning, so start with them. "Call" beats "Phone number". "Book" beats "Online booking available". If a button needs extra context, put it in the line of text above the buttons.</p>
+<p>Screen readers announce link and button text aloud, often in a list with nothing around it. A page with twenty cards that each say "View details" gives a screen reader user twenty identical links. Adding the business name to the accessible name, while the visible label stays short, fixes that. The same thinking applies to filters, and this walkthrough on <a href="https://dev.to/1clickdirectorybuilder/building-accessible-filter-controls-for-a-static-directory-3b9b">building accessible filter controls for a static directory</a> covers labels for checkboxes and dropdowns in more depth.</p>
+<h2 id="handle-missing-data-honestly">Handle missing data honestly</h2>
+<p>Google Maps exports are uneven. Some businesses have a website, a phone number and hours. Others have only an address. The card should change with the data, and a label should never point to something that is missing.</p>
+<p>A few rules keep this tidy:</p>
+<ol><li>If there is no website in the export, hide the "Visit website" button instead of linking to a search page or leaving a dead button.</li><li>If there is no phone number, drop the "Call" button and let "Get directions" take the first spot.</li><li>If a business has only an address, a single "View details" button still gives the card a clear next step.</li><li>Never fill a gap with a guess. A wrong phone number does more harm than a missing one.</li></ol>
+<p>Keep the button order stable when some buttons disappear. If "Call" is always first when it exists, people learn where to tap.</p>
+<h2 id="be-clear-about-links-that-leave-your-site">Be clear about links that leave your site</h2>
+<p>Visitors should know when a tap takes them off your directory. "Visit website" makes that plain. A small arrow icon or the domain shown under the button helps people who are wary of unfamiliar sites.</p>
+<p>Featured placements need the same care. If a business pays for a prominent link to its booking page, the label should say something like "Book with Harbor Dental" and the card should carry a visible "Featured" tag. A label that hides where a link goes costs a directory the trust it runs on.</p>
+<p>For tone, aim for the way a helpful person at a front desk would speak. Plain verbs, no exclamation marks, nothing clever. More examples of that voice are collected in these <a href="https://1clickdirectorybuilder.poetry.blog/">notes on writing the words on a directory site</a>.</p>
+<h2 id="check-the-labels-with-real-tasks">Check the labels with real tasks</h2>
+<p>Once the labels are set, hand two or three people a phone and a task: find a dentist open on Saturday and call them. Watch where they tap and where they pause. A pause over a button usually means the label didn't tell them enough.</p>
+<p>Click data helps too. If "View details" gets far more taps than "Call" in an urgent category like locksmiths, the card may be hiding something people want to know before they call, such as hours or the area served.</p>
+<p>1 Click Directory Builder turns a Google Maps export into a complete directory site with county, city and category pages, which is exactly the kind of site where one small wording decision repeats on every card.</p>
+<h2 id="questions-about-directory-button-labels">Questions about directory button labels</h2>
+<h3>Should buttons say "Call now" or just "Call"?</h3>
+<p>"Call" is enough. "Now" adds length without adding meaning, and on a narrow card the shorter label is less likely to wrap.</p>
+<h3>Is "Learn more" ever a good label?</h3>
+<p>It works when the next page really is a longer explanation, such as a guide page. On a listing card it is usually too vague, because visitors can't tell whether it opens your page or the business's site.</p>
+<h3>Should I show the phone number on the button itself?</h3>
+<p>On a phone, a short "Call" label is cleaner, since tapping dials the number anyway. On a desktop screen, showing the number beside the button helps visitors who will dial from another device.</p>
+<div class="related"><b>More from Directory Design and Copy Notes</b><ul><li><a href="../design-navigation-between-counties-cities-and-categories/">Designing Navigation Between Counties, Cities and Categories</a></li><li><a href="../storyboard-a-visitors-path-through-a-directory/">Storyboarding a Visitor's Path Through Your Directory Pages</a></li><li><a href="../pick-category-icons-for-a-local-directory/">How to Pick Category Icons for a Local Directory Site</a></li><li><a href="../choose-header-photos-for-city-and-category-pages/">How to Choose Header Photos for City and Category Pages</a></li></ul></div></div></article><footer><div class="wrap">© 2026 1 Click Directory Builder · <a href="../../">Directory Design and Copy Notes</a></div></footer>
+</body></html>
