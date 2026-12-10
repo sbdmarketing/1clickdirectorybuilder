@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Designing Listing Pages for a Photographer Directory</title><meta name="description" content="How to lay out category pages, listing cards and single listing pages for a photographer directory when you can&#x27;t reuse the photographers&#x27; own images."><link rel="canonical" href="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-listing-pages-for-a-photographer-directory/">
+<meta property="og:type" content="website"><meta property="og:title" content="Designing Listing Pages for a Photographer Directory"><meta property="og:description" content="How to lay out category pages, listing cards and single listing pages for a photographer directory when you can&#x27;t reuse the photographers&#x27; own images."><meta property="og:url" content="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-listing-pages-for-a-photographer-directory/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ea580c'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='white'%3E1C%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#111827;--accent:#ea580c;--soft:#fff4ec;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Designing Listing Pages for a Photographer Directory", "description": "How to lay out category pages, listing cards and single listing pages for a photographer directory when you can't reuse the photographers' own images.", "datePublished": "2026-12-09", "mainEntityOfPage": "https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-listing-pages-for-a-photographer-directory/", "author": {"@type": "Organization", "name": "1 Click Directory Builder"}, "publisher": {"@type": "Organization", "name": "1 Click Directory Builder"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">1C</span>Directory Design and Copy Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Directory Design and Copy Notes</a></div><h1>Designing Listing Pages for a Photographer Directory</h1>
+<div class="byline">1 Click Directory Builder · December 9, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#start-with-the-questions-visitors-bring">Start with the questions visitors bring</a></li><li><a href="#design-the-listing-card-around-the-portfolio-link">Design the listing card around the portfolio link</a></li><li><a href="#be-careful-with-images-you-don-t-own">Be careful with images you don't own</a></li><li><a href="#lay-out-the-single-listing-page">Lay out the single listing page</a></li><li><a href="#make-the-visual-style-of-the-site-step-back">Make the visual style of the site step back</a></li><li><a href="#check-it-on-a-slow-phone">Check it on a slow phone</a></li><li><a href="#questions-about-photographer-directory-design">Questions about photographer directory design</a></li></ol></nav>
+<p>A photographer directory has a design problem most directories never face. The people being listed sell pictures, and the visitors comparing them want to see pictures. A plain listing card with a name, a star rating and a phone number tells a couple planning a wedding almost nothing. Yet the directory owner usually has no right to show the photographers' work, and the Google Maps export behind the site rarely includes anything better than a storefront shot or a logo.</p>
+<p>So the layout has to do two jobs at once. It should make it easy to judge a photographer's style quickly, and it should send visitors to the photographer's own portfolio for the real look. This note walks through how I lay out category pages, listing cards and single listing pages for a photographer directory with those limits in mind.</p>
+<h2 id="start-with-the-questions-visitors-bring">Start with the questions visitors bring</h2>
+<p>People looking for a photographer usually arrive with a type of shoot in mind. Wedding, newborn, family, headshots, real estate, product, events, pets. They also care about where the photographer works, whether there is a studio they can visit and whether the photographer travels. Ratings matter, but style matters more, and style is the one thing a data export can't describe.</p>
+<p>That points to a page structure built around shoot type first and location second. A visitor on a city page should be able to narrow to "newborn" or "headshots" in one tap. If your categories come straight from Google Maps, you will see a lot of businesses tagged only as "Photographer", so plan on assigning shoot types yourself from each business's website and name.</p>
+<h2 id="design-the-listing-card-around-the-portfolio-link">Design the listing card around the portfolio link</h2>
+<p>On a category page, each card needs to answer one question: is this worth a click? For photographers, I keep the card short.</p>
+<ul><li>Business name and the area served</li><li>Shoot types, as two or three small tags</li><li>Studio or on-location, in plain words</li><li>Rating and review count, if you show them elsewhere on the site</li><li>Two actions: view the listing page and visit the portfolio</li></ul>
+<p>The portfolio button is the one most visitors want, so give it a clear label such as "See their portfolio" and make it obvious that it opens the photographer's own site. A label like "Website" is accurate but undersells what is behind it. I wrote about card layouts more generally in these notes on <a href="https://telegra.ph/Designing-Directory-Listing-Cards-People-Can-Scan-on-a-Phone-11-24">designing listing cards people can scan on a phone</a>, and the same rules apply here: one column on a phone, a tap target big enough for a thumb, and nothing that pushes the name below the fold.</p>
+<h2 id="be-careful-with-images-you-don-t-own">Be careful with images you don't own</h2>
+<p>It is tempting to pull photos from each business's Google listing or website and drop them into the card. Don't do that without permission. The photos on a Google listing were uploaded by the owner or by customers, and the images on a photographer's website are the photographer's own work, which they make a living from. Reusing them can upset the people you list and may break copyright rules where you operate.</p>
+<p>There are better options:</p>
+<ol><li>Ask photographers to send one image they're happy to have shown, with a credit line they choose.</li><li>Use a neutral placeholder for everyone else, so the page looks consistent rather than half broken.</li><li>Show the image only on the listing page, not the card, so the category grid stays light and fast.</li></ol>
+<p>If a photographer sends an image, write down when and how they gave permission. A simple spreadsheet column is enough. When they ask you to remove it later, you will know which file to take down.</p>
+<h2 id="lay-out-the-single-listing-page">Lay out the single listing page</h2>
+<p>The listing page has more room, so it can carry the details that don't fit on a card. I order it roughly like this:</p>
+<ol><li>Name, area served and the shoot types</li><li>The permitted image, if there is one, with its credit</li><li>A short summary in your own words of what the photographer offers, based on their site</li><li>Studio address if they have one, or "works on location" if they don't</li><li>Contact options: phone, website, and your contact form if you route inquiries</li><li>Rating and review count, with a note on where they come from</li></ol>
+<p>For the summary, describe and don't judge. "Focuses on newborn and family sessions, mostly at clients' homes" is useful. "Stunning, emotional imagery" is an opinion you haven't earned the right to give, and it reads like the photographer wrote it.</p>
+<h2 id="make-the-visual-style-of-the-site-step-back">Make the visual style of the site step back</h2>
+<p>A photographer directory should look calm. Busy backgrounds, heavy color blocks and decorative textures fight with any images on the page. I use a light background, one accent color for buttons and links, and plenty of white space around the image slot. Let the heading font carry the personality instead.</p>
+<p>Keep the image ratio consistent. A tall portrait next to a wide shot squeezed into a square makes the grid look messy. Pick one ratio for the listing page image, crop to it, and use a placeholder of the same shape.</p>
+<h2 id="check-it-on-a-slow-phone">Check it on a slow phone</h2>
+<p>Before launch, open a category page on a phone over mobile data and scroll. If cards jump around as images load, set fixed dimensions on the image containers. If the page takes several seconds to show anything, move images off the cards or lazy load them below the first few results.</p>
+<h2 id="questions-about-photographer-directory-design">Questions about photographer directory design</h2>
+<h3>Can I show photographers' Instagram posts instead?</h3>
+<p>Only if they agree. Embedding a public post through the platform's own embed tool is different from copying the image, but it still puts their work on your page and adds weight to it.</p>
+<h3>Should I sort photographers by rating?</h3>
+<p>Rating alone tends to favor businesses that have been around longest. For a photographer directory, sorting by shoot type match and distance first, then rating, usually gives visitors a fairer list. Say on the page how the list is sorted.</p>
+<h3>What if a photographer has no website?</h3>
+<p>Some work only through social media. Link to the profile they use most and label it clearly, such as "See their work on Instagram". If there is nowhere to see their work at all, the listing can still show contact details.</p>
+<p>If you're planning a niche site like this, there are more design notes on the <a href="https://1clickdirectorybuilder.photo.blog/">photo and image side of building directories</a>. 1 Click Directory Builder turns a Google Maps export into a complete directory site, so most of the time goes into the shoot type tags and the permissions, which is where it should go.</p>
+<div class="related"><b>More from Directory Design and Copy Notes</b><ul><li><a href="../write-button-labels-for-directory-listing-cards/">Writing Button and Link Labels for Directory Listing Cards</a></li><li><a href="../design-navigation-between-counties-cities-and-categories/">Designing Navigation Between Counties, Cities and Categories</a></li><li><a href="../storyboard-a-visitors-path-through-a-directory/">Storyboarding a Visitor's Path Through Your Directory Pages</a></li><li><a href="../pick-category-icons-for-a-local-directory/">How to Pick Category Icons for a Local Directory Site</a></li></ul></div></div></article><footer><div class="wrap">© 2026 1 Click Directory Builder · <a href="../../">Directory Design and Copy Notes</a></div></footer>
+</body></html>
