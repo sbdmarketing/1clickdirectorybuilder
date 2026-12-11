@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Designing Map Markers That Match Your Directory's Brand</title><meta name="description" content="How to design map markers for a niche directory: shapes that read at small sizes, brand colors, selected states, clusters and links to listing cards."><link rel="canonical" href="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-map-markers-for-a-directory-brand/">
+<meta property="og:type" content="website"><meta property="og:title" content="Designing Map Markers That Match Your Directory&#x27;s Brand"><meta property="og:description" content="How to design map markers for a niche directory: shapes that read at small sizes, brand colors, selected states, clusters and links to listing cards."><meta property="og:url" content="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-map-markers-for-a-directory-brand/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ea580c'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='white'%3E1C%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#111827;--accent:#ea580c;--soft:#fff4ec;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Designing Map Markers That Match Your Directory's Brand", "description": "How to design map markers for a niche directory: shapes that read at small sizes, brand colors, selected states, clusters and links to listing cards.", "datePublished": "2026-12-10", "mainEntityOfPage": "https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-map-markers-for-a-directory-brand/", "author": {"@type": "Organization", "name": "1 Click Directory Builder"}, "publisher": {"@type": "Organization", "name": "1 Click Directory Builder"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">1C</span>Directory Design and Copy Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Directory Design and Copy Notes</a></div><h1>Designing Map Markers That Match Your Directory's Brand</h1>
+<div class="byline">1 Click Directory Builder · December 10, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#start-from-what-the-marker-has-to-say">Start from what the marker has to say</a></li><li><a href="#pick-a-shape-that-reads-at-small-sizes">Pick a shape that reads at small sizes</a></li><li><a href="#use-brand-color-carefully">Use brand color carefully</a></li><li><a href="#handle-clusters-and-crowded-areas">Handle clusters and crowded areas</a></li><li><a href="#connect-the-marker-to-the-listing-card">Connect the marker to the listing card</a></li><li><a href="#export-the-files-properly">Export the files properly</a></li><li><a href="#questions-about-directory-map-markers">Questions about directory map markers</a></li></ol></nav>
+<p>Most directory owners spend an afternoon on the logo and about four minutes on the map. That's backwards for a lot of niche sites. On a city page with a map, the markers are the brand element visitors look at longest, because they scan the pins to see what's close before they read a single listing card.</p>
+<p>Default map pins are fine for a first version. Once the directory has a name, a color and a clear niche, though, the markers are one of the cheapest places to make the site feel like a finished product. This note covers how to design a marker set that fits your brand and still does its real job, which is helping someone find a business on a small screen.</p>
+<h2 id="start-from-what-the-marker-has-to-say">Start from what the marker has to say</h2>
+<p>Before picking a shape or color, write down what a visitor needs to learn from a pin without tapping it. For most directories the list is short. Where is the business, and is it the one I'm looking at in the list? Some niches add a second question, like whether a place is featured, or which category it belongs to when the map mixes several.</p>
+<p>Keep that list to two items at most. A marker carrying four kinds of information turns into a puzzle. If you want category, featured status, open hours and rating all on the map, pick the two that matter for your niche and leave the rest on the listing card.</p>
+<h2 id="pick-a-shape-that-reads-at-small-sizes">Pick a shape that reads at small sizes</h2>
+<p>On a phone, a marker is often drawn somewhere between 24 and 36 pixels tall. Detailed illustrations fall apart at that size. A wrench, a tooth or a paw print might look great in your design file and turn into a gray smudge on a busy street map.</p>
+<p>Shapes that hold up well:</p>
+<ul><li>A classic teardrop pin with a single letter or simple glyph inside</li><li>A solid circle with a thin white border, which separates it from the map tiles</li><li>A rounded square that echoes the corners of your listing cards</li></ul>
+<p>Test any shape by placing it on the busiest part of the map you'll use, usually a downtown area with many street labels. If you have to squint, simplify it.</p>
+<h2 id="use-brand-color-carefully">Use brand color carefully</h2>
+<p>Your accent color is the obvious choice for the main marker. Check two things first. The color has to stand out against the map style you use, and many default map styles already use blues, greens and yellows for water, parks and roads. A green brand marker on a park-heavy area can disappear.</p>
+<p>The second check is contrast between marker states. If the selected marker is only a slightly darker shade of the normal one, visitors won't see which pin matches the card they tapped. Make the selected state clearly different. Bigger, with a darker fill and a white outline, usually works. Don't rely on color alone for any state either, since some visitors can't tell certain colors apart. Size or an outline change covers that.</p>
+<h2 id="handle-clusters-and-crowded-areas">Handle clusters and crowded areas</h2>
+<p>A city page for a dense niche can put 80 pins inside a few blocks. Custom markers make this worse if they're large. Most map libraries support clustering, where nearby pins merge into a single badge showing a count. Style that badge with the same visual language as your markers, so the map still looks like one system.</p>
+<p>Keep the cluster badge readable. A white number on your accent color, with enough padding that a two-digit count fits, is enough. Avoid gradients and drop shadows inside the badge, which tend to blur at small sizes. If the map loads slowly because of the marker images, the problem is often loading everything at once. This walkthrough on <a href="https://dev.to/1clickdirectorybuilder/lazy-loading-a-listings-map-on-static-directory-pages-19oi">lazy-loading a listings map on static directory pages</a> covers how to delay the map until a visitor needs it.</p>
+<h2 id="connect-the-marker-to-the-listing-card">Connect the marker to the listing card</h2>
+<p>The marker and the card should feel like two views of the same thing. A few small links between them help:</p>
+<ol><li>Show the same letter, number or icon on the pin and on the card, so a visitor can match them at a glance.</li><li>Highlight the card when its pin is tapped, and highlight the pin when the card is tapped or scrolled into view.</li><li>Use the same accent color for the featured badge on the card and the featured marker on the map.</li></ol>
+<p>This matters most for featured listings. If a paid placement gets a special marker, label it the same way on the card so visitors understand why that pin looks different. A gold star on the map with no explanation on the card reads like a trick.</p>
+<h2 id="export-the-files-properly">Export the files properly</h2>
+<p>For a static directory, SVG markers are usually the right format. They stay sharp on high-density phone screens, they're small and you can change the fill color in code instead of keeping separate image files for each state. Keep a simple naming pattern, such as marker-default.svg, marker-selected.svg and marker-featured.svg, and store the source design file next to them.</p>
+<p>Write a short note in your style guide with the marker sizes, colors and states. When you build a second directory in a different niche, or hand the site to a client, that note saves you from redesigning everything. If you want more ideas on visual consistency for niche sites, the <a href="https://1clickdirectorybuilder.art.blog/">branding and visual design notes for niche directories</a> go further into color, type and icons.</p>
+<h2 id="questions-about-directory-map-markers">Questions about directory map markers</h2>
+<h3>Should every category get its own marker color?</h3>
+<p>Only if the map regularly shows several categories at once and visitors need to tell them apart. If the page already filters to one category, a single marker color is clearer. More than five or six marker colors becomes hard to read.</p>
+<h3>Can I use the business logo as the map marker?</h3>
+<p>It rarely works. Logos come in different shapes and colors, and at marker size most become unreadable. Show logos on the listing card and keep markers consistent across the whole map.</p>
+<h3>Do custom markers slow down the page?</h3>
+<p>A few small SVG files won't. Problems come from loading large PNG images for every pin, or from loading the whole map before the visitor scrolls to it. Keep marker files small and delay the map where you can.</p>
+<p>1 Click Directory Builder turns a Google Maps export into a complete directory site with a map on each city page, so most of the time goes into choices like these instead of setting up the map itself.</p>
+<div class="related"><b>More from Directory Design and Copy Notes</b><ul><li><a href="../design-listing-pages-for-a-photographer-directory/">Designing Listing Pages for a Photographer Directory</a></li><li><a href="../write-button-labels-for-directory-listing-cards/">Writing Button and Link Labels for Directory Listing Cards</a></li><li><a href="../design-navigation-between-counties-cities-and-categories/">Designing Navigation Between Counties, Cities and Categories</a></li><li><a href="../storyboard-a-visitors-path-through-a-directory/">Storyboarding a Visitor's Path Through Your Directory Pages</a></li></ul></div></div></article><footer><div class="wrap">© 2026 1 Click Directory Builder · <a href="../../">Directory Design and Copy Notes</a></div></footer>
+</body></html>
