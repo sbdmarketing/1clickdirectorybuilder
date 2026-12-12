@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Designing a Call and Directions Bar for Listing Pages on Phones</title><meta name="description" content="How to design a fixed call and directions bar for directory listing pages on phones: which buttons, how many, labels, sizes and when to leave it out."><link rel="canonical" href="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-a-call-and-directions-bar-for-listing-pages/">
+<meta property="og:type" content="website"><meta property="og:title" content="Designing a Call and Directions Bar for Listing Pages on Phones"><meta property="og:description" content="How to design a fixed call and directions bar for directory listing pages on phones: which buttons, how many, labels, sizes and when to leave it out."><meta property="og:url" content="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-a-call-and-directions-bar-for-listing-pages/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ea580c'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='white'%3E1C%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#111827;--accent:#ea580c;--soft:#fff4ec;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Designing a Call and Directions Bar for Listing Pages on Phones", "description": "How to design a fixed call and directions bar for directory listing pages on phones: which buttons, how many, labels, sizes and when to leave it out.", "datePublished": "2026-12-12", "mainEntityOfPage": "https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-a-call-and-directions-bar-for-listing-pages/", "author": {"@type": "Organization", "name": "1 Click Directory Builder"}, "publisher": {"@type": "Organization", "name": "1 Click Directory Builder"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">1C</span>Directory Design and Copy Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Directory Design and Copy Notes</a></div><h1>Designing a Call and Directions Bar for Listing Pages on Phones</h1>
+<div class="byline">1 Click Directory Builder · December 12, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#pick-the-actions-that-matter-most">Pick the actions that matter most</a></li><li><a href="#handle-missing-data-gracefully">Handle missing data gracefully</a></li><li><a href="#label-buttons-in-plain-words">Label buttons in plain words</a></li><li><a href="#size-spacing-and-contrast">Size, spacing and contrast</a></li><li><a href="#don-t-let-it-get-in-the-way">Don't let it get in the way</a></li><li><a href="#measure-whether-it-helps">Measure whether it helps</a></li><li><a href="#questions-about-listing-page-action-bars">Questions about listing page action bars</a></li></ol></nav>
+<p>On a phone, a directory listing page has one main job. Someone has found a business that looks right, and now they want to call it, get directions or open its website. If those actions sit halfway down the page under the hours, photos and description, the visitor has to scroll to find them, and some won't bother.</p>
+<p>A small bar fixed to the bottom of the screen solves this. It stays in view while the visitor reads, and the most likely next step is always one tap away. It is a common pattern in apps and booking sites, and it suits directory listing pages well. The details matter, though, because a clumsy bar covers content and gets in the way.</p>
+<h2 id="pick-the-actions-that-matter-most">Pick the actions that matter most</h2>
+<p>A bottom bar has room for two or three buttons at most. More than that and each button becomes too small to tap comfortably, and the labels get cut off.</p>
+<p>For most local directories, Call and Directions are the two that matter. They match what people do after choosing a local business. A Website button can be a third, but think about whether it earns the space. For restaurants and shops, many visitors want the website to check a menu or stock. For plumbers or locksmiths, almost everyone calls.</p>
+<p>You can vary the bar by category. A home services directory might show Call and Directions, while a restaurant directory shows Call, Directions and Menu or Website. Keep the order consistent within a category so returning visitors know where to tap.</p>
+<h2 id="handle-missing-data-gracefully">Handle missing data gracefully</h2>
+<p>Not every listing has every field. Some businesses have no phone number in the export, and service-area businesses may hide their street address. Don't show a button that leads nowhere.</p>
+<p>When a field is missing, drop the button and let the remaining ones take the space. If a listing has neither a phone number nor an address, leave the bar off that page entirely. An empty or half-broken bar looks worse than none.</p>
+<p>Be careful with directions for service-area businesses. If the address is hidden or the business travels to customers, a Directions button that leads to a vague town center will confuse people. Show Call and Website instead.</p>
+<h2 id="label-buttons-in-plain-words">Label buttons in plain words</h2>
+<p>Icons alone are not enough. A phone icon is widely understood, but a map pin can mean "location" or "directions" and a globe can mean many things. Pair each icon with a one-word label: Call, Directions, Website.</p>
+<p>Avoid clever wording here. "Get in touch" or "Find us" may sound friendlier, but they slow people down at the exact moment they are ready to act. The labels should match what happens when the button is tapped.</p>
+<p>For the Call button, consider whether to show the phone number itself. Some visitors like to see the number before dialing, especially if they plan to call later. A good compromise is a clear Call button in the bar and the full number visible in the business details above.</p>
+<h2 id="size-spacing-and-contrast">Size, spacing and contrast</h2>
+<p>The bar should be tall enough for comfortable tapping but no taller. Each button needs a touch target of at least 44 by 44 CSS pixels, which is a common accessibility guideline, and in practice a bar around 56 to 64 pixels tall works well.</p>
+<p>Use your accent color for the main action, usually Call, and a quieter style for the others. Make sure text on colored buttons has enough contrast to read in sunlight. Leave a little space between buttons so a slightly off-center tap doesn't trigger the wrong one.</p>
+<p>Remember the bottom of modern phones. Many have a gesture bar or rounded corners at the bottom edge. Add padding using the safe area inset in CSS so the buttons don't sit under the system controls.</p>
+<h2 id="don-t-let-it-get-in-the-way">Don't let it get in the way</h2>
+<p>A fixed bar takes space from every screen the visitor scrolls through. A few rules keep it from becoming a nuisance:</p>
+<ul><li>Show it only on phones and small tablets. On desktop, normal buttons near the top of the page are enough.</li><li>Add bottom padding to the page so the last lines of content aren't hidden behind the bar.</li><li>Hide it when the on-screen keyboard is open, for example when someone is typing in a contact form.</li><li>Keep it off category and city pages, where visitors are still comparing and haven't picked a business.</li></ul>
+<p>Test it with a long listing page and a short one. On short pages the bar can feel heavy. If that happens, consider showing it only after the visitor scrolls past the business name.</p>
+<h2 id="measure-whether-it-helps">Measure whether it helps</h2>
+<p>The point of the bar is more calls, directions requests and website visits. Track taps on each button as separate events in your analytics, and compare them with the period before the bar went live. The note on <a href="https://1clickdirectorybuilder.framer.website/articles/track-call-directions-and-website-taps">tracking call, directions and website taps on directory listings</a> covers how to set up those events in a way businesses can understand.</p>
+<p>If one button rarely gets tapped in a category, drop it there and give the others more room. For more layout ideas along these lines, see the <a href="https://1clickdirectorybuilder.design.blog/">notes on layout and usability for directory websites</a>.</p>
+<h2 id="questions-about-listing-page-action-bars">Questions about listing page action bars</h2>
+<h3>Should the bar appear on every listing page?</h3>
+<p>Only on pages where at least one action is available. If a listing has no phone, address or website, leave the bar off.</p>
+<h3>Is a floating round button better than a full-width bar?</h3>
+<p>A single floating Call button can work for emergency trades, but a bar is clearer when there are two or three actions. Pick one pattern and use it consistently.</p>
+<h3>Will a fixed bar annoy visitors?</h3>
+<p>It can if it is too tall or covers content. Keep it slim, add page padding and hide it when typing. 1 Click Directory Builder turns a Google Maps export into a complete directory site, and small layout touches like this decide how easily visitors act on what they find.</p>
+<div class="related"><b>More from Directory Design and Copy Notes</b><ul><li><a href="../display-opening-hours-on-directory-listings/">How to Display Opening Hours on Directory Listings Clearly</a></li><li><a href="../design-map-markers-for-a-directory-brand/">Designing Map Markers That Match Your Directory's Brand</a></li><li><a href="../design-listing-pages-for-a-photographer-directory/">Designing Listing Pages for a Photographer Directory</a></li><li><a href="../write-button-labels-for-directory-listing-cards/">Writing Button and Link Labels for Directory Listing Cards</a></li></ul></div></div></article><footer><div class="wrap">© 2026 1 Click Directory Builder · <a href="../../">Directory Design and Copy Notes</a></div></footer>
+</body></html>
