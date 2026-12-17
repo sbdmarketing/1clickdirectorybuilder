@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cropping Listing Photos So Directory Cards Line Up</title><meta name="description" content="How to pick one aspect ratio, set focal points and handle odd photos so listing cards on a local directory line up neatly on phones and desktop screens."><link rel="canonical" href="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/crop-listing-photos-so-directory-cards-line-up/">
+<meta property="og:type" content="website"><meta property="og:title" content="Cropping Listing Photos So Directory Cards Line Up"><meta property="og:description" content="How to pick one aspect ratio, set focal points and handle odd photos so listing cards on a local directory line up neatly on phones and desktop screens."><meta property="og:url" content="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/crop-listing-photos-so-directory-cards-line-up/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ea580c'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='white'%3E1C%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#111827;--accent:#ea580c;--soft:#fff4ec;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cropping Listing Photos So Directory Cards Line Up", "description": "How to pick one aspect ratio, set focal points and handle odd photos so listing cards on a local directory line up neatly on phones and desktop screens.", "datePublished": "2026-12-16", "mainEntityOfPage": "https://sbdmarketing.github.io/1clickdirectorybuilder/articles/crop-listing-photos-so-directory-cards-line-up/", "author": {"@type": "Organization", "name": "1 Click Directory Builder"}, "publisher": {"@type": "Organization", "name": "1 Click Directory Builder"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">1C</span>Directory Design and Copy Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Directory Design and Copy Notes</a></div><h1>Cropping Listing Photos So Directory Cards Line Up</h1>
+<div class="byline">1 Click Directory Builder · December 16, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#pick-one-aspect-ratio-for-every-card">Pick one aspect ratio for every card</a></li><li><a href="#decide-where-the-crop-lands">Decide where the crop lands</a></li><li><a href="#handle-the-photos-that-don-t-fit-at-all">Handle the photos that don't fit at all</a></li><li><a href="#size-the-files-for-the-frame-you-chose">Size the files for the frame you chose</a></li><li><a href="#check-a-full-page-not-one-card">Check a full page, not one card</a></li><li><a href="#keep-the-crop-consistent-across-the-site">Keep the crop consistent across the site</a></li><li><a href="#questions-about-cropping-listing-photos">Questions about cropping listing photos</a></li></ol></nav>
+<p>Open almost any city page on a new directory and you can spot the photo problem in a second. One card has a tall storefront shot, the next has a wide panorama of a parking lot, and a third has a logo squeezed into a square. The text below each image starts at a different height, the grid looks broken, and the page feels less trustworthy than it really is.</p>
+<p>Most of this comes from the source. Photos pulled from a Google Maps export arrive in whatever shape the business owner or a passing customer uploaded. You can't control what comes in, but you can control how it's framed on your cards. This note covers how to crop listing photos so a page of cards reads as one tidy set.</p>
+<h2 id="pick-one-aspect-ratio-for-every-card">Pick one aspect ratio for every card</h2>
+<p>The single decision that fixes most layouts is choosing one shape for the image area and sticking to it. Common choices are 4:3, 3:2 and 16:9. Wider ratios take less vertical space, which helps on phones where every card pushes the next one further down. Taller ratios show more of a storefront or a dish.</p>
+<p>For most local directories, 4:3 or 3:2 is a safe middle. Storefronts, interiors and work photos all survive it reasonably well. A 16:9 frame can cut the top off a building or the bottom off a plate of food.</p>
+<p>In CSS this usually means giving the image container a fixed aspect ratio and letting the image fill it with object-fit set to cover. Every card then has an image block of the same height at a given width, so the titles and buttons below line up across the row.</p>
+<h2 id="decide-where-the-crop-lands">Decide where the crop lands</h2>
+<p>Cover-style cropping centers the image by default and trims whatever falls outside the frame. That works for many photos and fails badly for some. A tall photo of a barbershop sign might lose the sign entirely. A shot of a mechanic under a car might end up as a close crop of concrete.</p>
+<p>A few habits help here:</p>
+<ul><li>Use object-position to shift the crop upward for storefront photos, since signs and windows tend to sit in the upper half of the frame</li><li>Leave food and product shots centered, because the subject is usually in the middle</li><li>If your build step can store a focal point per listing, use it for the handful of listings people actually look at most</li></ul>
+<p>You don't need a focal point for every listing. Fix the ones on your busiest city and category pages, and let the default handle the long tail.</p>
+<h2 id="handle-the-photos-that-don-t-fit-at-all">Handle the photos that don't fit at all</h2>
+<p>Some images will never crop well. Logos on white backgrounds are the usual culprit. Cropping a wide logo into a 4:3 frame either cuts off letters or leaves it tiny in the middle of a blank box. Screenshots of menus and flyers have the same problem, as do photos taken sideways.</p>
+<p>For logos, it's better to switch the fit to contain and add a neutral background color, so the whole mark shows with padding around it. Keep that background consistent with your card style so it looks deliberate. For flyers, menus and blurry or sideways shots, the honest answer is often to skip the photo and fall back to the placeholder you use for listings with no image. There's a good walkthrough on <a href="https://www.tumblr.com/1clickdirectorybuilder/835470237618094080/choosing-placeholder-images-for-directory-listings">choosing placeholder images for listings that have no photo</a> if you haven't settled on one yet.</p>
+<p>A simple rule works: if a photo makes the business look worse than no photo would, leave it out.</p>
+<h2 id="size-the-files-for-the-frame-you-chose">Size the files for the frame you chose</h2>
+<p>Once the ratio is fixed, you know exactly how big each image needs to be. A card that shows a photo at 360 pixels wide on a phone doesn't need a 4,000 pixel original. Resize at build time to a few widths, serve them with srcset, and let the browser pick.</p>
+<p>Set explicit width and height attributes, or rely on the aspect ratio on the container, so the browser reserves space before the image loads. That stops the text from jumping down the page as photos arrive, which is one of the most annoying things a visitor can see on a listing grid.</p>
+<h2 id="check-a-full-page-not-one-card">Check a full page, not one card</h2>
+<p>Cropping decisions look fine in isolation and fall apart in a grid. After you set your ratio and positions, look at a real city page with twenty or thirty listings at three widths: a narrow phone, a tablet and a laptop. Scroll the whole thing.</p>
+<p>You're looking for a few specific problems:</p>
+<ol><li>Faces or signs cut in half by the crop</li><li>Logos that look tiny or clipped</li><li>Rows where one dark or busy photo pulls the eye away from everything else</li><li>Cards where the photo seems to belong to a different business</li></ol>
+<p>That last one happens more than you'd expect with scraped images. A photo of a neighboring shop, a street view of the wrong block or an unrelated stock image can slip into an export.</p>
+<h2 id="keep-the-crop-consistent-across-the-site">Keep the crop consistent across the site</h2>
+<p>Use the same ratio on city pages, category pages and search results. If a visitor sees a card cropped one way on a city page and a different way in search, the site feels stitched together. Single business pages can use a larger, wider hero image, but keep the listing cards identical wherever they appear.</p>
+<p>Write the choice down in a short design note: the ratio, the default position, the logo rule and the fallback rule. When you or a client adds a new niche months later, you won't have to rediscover any of it. More ideas on handling images across a directory are in these <a href="https://1clickdirectorybuilder.photo.blog/">notes on photos and images for directory sites</a>.</p>
+<h2 id="questions-about-cropping-listing-photos">Questions about cropping listing photos</h2>
+<h3>Should I crop photos at build time or with CSS?</h3>
+<p>Both work. CSS cropping is simpler and keeps the original file, but the browser still downloads pixels it never shows. Cropping at build time produces smaller files. Many sites resize at build time and let CSS handle the final framing.</p>
+<h3>What if a business complains about how its photo is cropped?</h3>
+<p>Adjust the focal point for that listing or swap in a photo they send you.</p>
+<h3>Is a square crop a good default?</h3>
+<p>It can be, especially for logo-heavy niches. For storefronts and interiors, a slightly wider ratio usually shows more of what visitors want to see.</p>
+<p>1 Click Directory Builder turns a Google Maps export into a complete directory site, so once the card style is settled, the same framing carries across every city and category page it generates.</p>
+<div class="related"><b>More from Directory Design and Copy Notes</b><ul><li><a href="../write-map-popup-text-for-directory-listings/">What to Write in the Map Popup for Each Directory Listing</a></li><li><a href="../design-filter-and-sort-controls-for-category-pages/">Designing Filter and Sort Controls for Directory Category Pages</a></li><li><a href="../design-a-call-and-directions-bar-for-listing-pages/">Designing a Call and Directions Bar for Listing Pages on Phones</a></li><li><a href="../display-opening-hours-on-directory-listings/">How to Display Opening Hours on Directory Listings Clearly</a></li></ul></div></div></article><footer><div class="wrap">© 2026 1 Click Directory Builder · <a href="../../">Directory Design and Copy Notes</a></div></footer>
+</body></html>
