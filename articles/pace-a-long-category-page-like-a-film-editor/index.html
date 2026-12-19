@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pacing a Long Directory Category Page Like a Film Editor</title><meta name="description" content="How film editing habits help long directory category pages: an establishing intro, grouped listings, jump links, trimmed labels and a clear ending."><link rel="canonical" href="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/pace-a-long-category-page-like-a-film-editor/">
+<meta property="og:type" content="website"><meta property="og:title" content="Pacing a Long Directory Category Page Like a Film Editor"><meta property="og:description" content="How film editing habits help long directory category pages: an establishing intro, grouped listings, jump links, trimmed labels and a clear ending."><meta property="og:url" content="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/pace-a-long-category-page-like-a-film-editor/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ea580c'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='white'%3E1C%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#111827;--accent:#ea580c;--soft:#fff4ec;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Pacing a Long Directory Category Page Like a Film Editor", "description": "How film editing habits help long directory category pages: an establishing intro, grouped listings, jump links, trimmed labels and a clear ending.", "datePublished": "2026-12-18", "mainEntityOfPage": "https://sbdmarketing.github.io/1clickdirectorybuilder/articles/pace-a-long-category-page-like-a-film-editor/", "author": {"@type": "Organization", "name": "1 Click Directory Builder"}, "publisher": {"@type": "Organization", "name": "1 Click Directory Builder"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">1C</span>Directory Design and Copy Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Directory Design and Copy Notes</a></div><h1>Pacing a Long Directory Category Page Like a Film Editor</h1>
+<div class="byline">1 Click Directory Builder · December 18, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#open-with-an-establishing-shot">Open with an establishing shot</a></li><li><a href="#cut-the-list-into-scenes">Cut the list into scenes</a></li><li><a href="#use-jump-links-as-chapter-markers">Use jump links as chapter markers</a></li><li><a href="#hold-on-the-moments-that-matter">Hold on the moments that matter</a></li><li><a href="#trim-what-repeats">Trim what repeats</a></li><li><a href="#end-on-a-clear-final-shot">End on a clear final shot</a></li><li><a href="#questions-about-pacing-long-directory-pages">Questions about pacing long directory pages</a></li></ol></nav>
+<p>A category page for plumbers in a big city can hold sixty or more listings. On a phone that is a long scroll, and most of it looks the same: a name, a rating, a phone number, a button. Visitors start skimming after the first screen, and many leave before they reach the businesses that would actually suit them.</p>
+<p>Film editors deal with the same problem in a different medium. A long film needs changes in rhythm so the audience stays oriented and does not drift. Editors cut to a wide shot to remind you where you are, they hold on a moment that matters, and they trim what repeats. A long directory page can borrow those habits without becoming flashy.</p>
+<h2 id="open-with-an-establishing-shot">Open with an establishing shot</h2>
+<p>Many films start with a wide view of the city or the house before the first close-up. It tells the viewer where they are. A category page needs the same thing in a few lines at the top: the category, the city, how many businesses are listed and when the data was last checked.</p>
+<p>Keep it short. Two sentences and a count are enough. A line such as "41 plumbers in Fresno, checked in December" orients the visitor faster than a paragraph about why plumbing matters. If the page has filters, show them right under this opening so the visitor knows they can narrow the list before they start scrolling.</p>
+<h2 id="cut-the-list-into-scenes">Cut the list into scenes</h2>
+<p>An editor rarely shows one unbroken take for twenty minutes. A long list of listings works better when it is split into groups that make sense to the visitor. Good scene breaks for a category page include:</p>
+<ul><li>Neighborhood or nearby town, when the city is large</li><li>Service type, such as emergency repairs versus remodeling</li><li>Open now versus closed, if your data has reliable hours</li><li>Businesses with a website versus those with only a phone number</li></ul>
+<p>Each group gets a short heading and its own count. The heading acts like a cut. It tells the visitor something has changed, and it gives them a natural place to stop and decide whether to keep going. Pick one way of grouping per page, because mixing neighborhood groups and service groups on the same page confuses people quickly.</p>
+<h2 id="use-jump-links-as-chapter-markers">Use jump links as chapter markers</h2>
+<p>Streaming apps let viewers skip to a chapter. On a page with five or six groups, a short row of jump links near the top does the same job. A visitor looking for a plumber in one neighborhood can tap straight to that section instead of scrolling past four others.</p>
+<p>Label these links with the same words as the group headings. If a heading says "North Side", the link should say "North Side" too, and not "Northern neighborhoods". On a phone, keep the row to one or two lines and let it wrap. A row that scrolls sideways hides options people never see.</p>
+<h2 id="hold-on-the-moments-that-matter">Hold on the moments that matter</h2>
+<p>Editors slow down for the moments the audience needs to absorb. On a category page those moments are usually decisions, like comparing two businesses or realizing the list is too broad. A good place for a short note is right after the first group. One or two sentences can explain how the list is sorted, or point to a filter most visitors find useful, like "Need someone today? Use the Open now filter."</p>
+<p>Avoid putting long guide content in the middle of the list. A paragraph about how to choose a contractor belongs above the list or on its own guide page, linked from the top. Dropped into the middle, it feels like an ad break, and people scroll past it fast. There is more on how list length and loading choices affect search visitors in this piece on <a href="https://sbdmarketing-directory-seo-notes.static.hf.space/articles/pagination-or-infinite-scroll-on-category-pages/index.html">pagination or infinite scroll on directory category pages</a>.</p>
+<h2 id="trim-what-repeats">Trim what repeats</h2>
+<p>The hardest part of editing is cutting. Directory cards repeat the same labels on every card: "Phone:", "Website:", "Address:". On a long page those labels add up to a lot of visual noise. Icons or simple formatting can carry the meaning instead, as long as screen readers still get a proper label.</p>
+<p>Look at what else repeats. If every listing in the "Emergency" group says "24 hours", the group heading can say it once. If every card has the same "View details" button, consider making the business name itself the link and dropping the button. Each trim makes the page shorter to scroll and easier to scan.</p>
+<h2 id="end-on-a-clear-final-shot">End on a clear final shot</h2>
+<p>Films end on a shot that tells you the story is over. Category pages often just stop after the last card, which leaves visitors unsure whether they missed something. A short closing block helps. It can hold links to the same category in nearby cities, a link to related categories and a line inviting businesses to request a correction or addition. That gives the visitor somewhere to go if the list did not have what they needed.</p>
+<p>For agencies building directories for clients, this closing block is also a good place to repeat the contact route for the directory owner, since a visitor who reached the bottom is often still looking. Our <a href="https://1clickdirectorybuilder.movie.blog/">movie and storytelling notes for directory builders</a> collect more ideas borrowed from film.</p>
+<h2 id="questions-about-pacing-long-directory-pages">Questions about pacing long directory pages</h2>
+<h3>How many listings should one group hold?</h3>
+<p>There is no fixed rule. Groups of roughly five to fifteen listings are easy to scan on a phone, but the right size depends on your data. If a group has only one or two businesses, merge it with a neighbor.</p>
+<h3>Should I split long category pages into separate pages instead?</h3>
+<p>Sometimes. If a city has clear districts and people search for them by name, separate district pages can make sense. If not, one page with groups and jump links keeps everything in one place and avoids thin pages.</p>
+<h3>Do these changes need a developer?</h3>
+<p>Group headings, counts and jump links come from your data and your page template, so they are usually a single template change rather than page-by-page work. 1 Click Directory Builder turns a Google Maps export into a complete directory site, and the template is where pacing decisions like these live.</p>
+<div class="related"><b>More from Directory Design and Copy Notes</b><ul><li><a href="../choose-illustrations-instead-of-stock-photos/">Choosing Illustrations Instead of Stock Photos for a Niche Directory</a></li><li><a href="../crop-listing-photos-so-directory-cards-line-up/">Cropping Listing Photos So Directory Cards Line Up</a></li><li><a href="../write-map-popup-text-for-directory-listings/">What to Write in the Map Popup for Each Directory Listing</a></li><li><a href="../design-filter-and-sort-controls-for-category-pages/">Designing Filter and Sort Controls for Directory Category Pages</a></li></ul></div></div></article><footer><div class="wrap">© 2026 1 Click Directory Builder · <a href="../../">Directory Design and Copy Notes</a></div></footer>
+</body></html>
