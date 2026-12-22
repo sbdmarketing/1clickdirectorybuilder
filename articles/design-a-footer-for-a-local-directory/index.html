@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Design a Footer for a Local Directory Website</title><meta name="description" content="What to put in a local directory footer: nearby city and category links, trust details, phone-first layout and the clutter worth removing from every template."><link rel="canonical" href="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-a-footer-for-a-local-directory/">
+<meta property="og:type" content="website"><meta property="og:title" content="How to Design a Footer for a Local Directory Website"><meta property="og:description" content="What to put in a local directory footer: nearby city and category links, trust details, phone-first layout and the clutter worth removing from every template."><meta property="og:url" content="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-a-footer-for-a-local-directory/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ea580c'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='white'%3E1C%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#111827;--accent:#ea580c;--soft:#fff4ec;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Design a Footer for a Local Directory Website", "description": "What to put in a local directory footer: nearby city and category links, trust details, phone-first layout and the clutter worth removing from every template.", "datePublished": "2026-12-21", "mainEntityOfPage": "https://sbdmarketing.github.io/1clickdirectorybuilder/articles/design-a-footer-for-a-local-directory/", "author": {"@type": "Organization", "name": "1 Click Directory Builder"}, "publisher": {"@type": "Organization", "name": "1 Click Directory Builder"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">1C</span>Directory Design and Copy Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Directory Design and Copy Notes</a></div><h1>How to Design a Footer for a Local Directory Website</h1>
+<div class="byline">1 Click Directory Builder · December 21, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#what-visitors-are-doing-when-they-reach-the-footer">What visitors are doing when they reach the footer</a></li><li><a href="#links-that-help-someone-find-a-different-business">Links that help someone find a different business</a></li><li><a href="#trust-details-that-belong-at-the-bottom">Trust details that belong at the bottom</a></li><li><a href="#laying-out-the-footer-on-a-phone">Laying out the footer on a phone</a></li><li><a href="#what-to-leave-out">What to leave out</a></li><li><a href="#keep-the-footer-consistent-across-templates">Keep the footer consistent across templates</a></li><li><a href="#questions-about-directory-footers">Questions about directory footers</a></li></ol></nav>
+<p>Most people who design a local directory spend their time on the homepage, the city pages and the listing cards. The footer gets whatever the theme came with: a copyright line, a privacy link and maybe a logo. On a directory that is a missed chance, because the footer is where visitors end up after scrolling a long category page and not finding what they wanted.</p>
+<p>A directory footer has a different job from a footer on a company website. Nobody needs your mission statement at the bottom of a page of plumbers. They need a way to get to the next useful page, and a few signs that the site is run by someone who answers email. This note covers what to put in a directory footer, how to lay it out on a phone and what to leave out.</p>
+<h2 id="what-visitors-are-doing-when-they-reach-the-footer">What visitors are doing when they reach the footer</h2>
+<p>Think about how someone gets to the bottom of a city page. They have scrolled past every listing and still have not called anyone. Some are in the wrong city. Others want a different category, or are wondering whether this site can be trusted at all.</p>
+<p>So the footer should answer three practical questions without making the visitor scroll back up: where else can I look, who runs this, and how do I report a problem. Everything you add should serve one of those. If a link does not help someone find a business or decide whether to trust the listings, it probably belongs on a separate page or nowhere.</p>
+<h2 id="links-that-help-someone-find-a-different-business">Links that help someone find a different business</h2>
+<p>The most useful footer block on a directory is a short set of links to nearby places and related categories. On a city page for a mid-sized town, that might be the five or six closest cities you cover and the county page. On a category page, it might be the categories people often confuse with this one. Someone on a page for roof repair may really want gutter cleaning.</p>
+<p>Keep these lists short. A footer with sixty city links looks like a sitemap and is hard to tap on a phone. Pick the handful that a visitor on that specific page would most likely want, and let the county page or a "browse all cities" link carry the rest. If your templates generate the footer per page, you can choose the links from your data: nearest cities by distance, or categories that share many listings.</p>
+<p>How these links fit with the rest of your internal linking matters too. The footer should support the main links between <a href="https://sbdmarketing-directory-seo-notes.static.hf.space/articles/internal-links-between-city-and-category-pages/index.html">city and category pages on a directory</a>, not replace them. A visitor who only finds the next city through the footer is a sign the page body needs a better link higher up.</p>
+<h2 id="trust-details-that-belong-at-the-bottom">Trust details that belong at the bottom</h2>
+<p>A visitor deciding whether to call a business from your list wants some idea of where the information came from. The footer is a good home for a single plain sentence about your source and how often you refresh it, with a link to a longer about page. Something like "Listings come from public Google Maps data and are checked every few months" does more than a badge or a slogan.</p>
+<p>The other trust items are simple:</p>
+<ul><li>A link to your about page</li><li>A way to request a correction or removal</li><li>A contact link or email address</li><li>Your privacy page, and a note on featured listings if you sell them</li></ul>
+<p>If you sell featured placements, say so in the footer in one line and link to the page that explains how they work. Visitors notice paid placements anyway. Explaining them openly is better than letting people guess.</p>
+<h2 id="laying-out-the-footer-on-a-phone">Laying out the footer on a phone</h2>
+<p>On a desktop screen, footers often use four or five columns side by side. On a phone those columns stack into one long column, and a footer that looked tidy becomes a wall of links. Design the phone version first.</p>
+<p>A few habits help. Group links under short headings such as "Nearby cities" and "Related services" so a visitor can skip a whole group. Give each link enough height to tap without hitting its neighbor; the usual guidance is a target of at least around 44 to 48 pixels, which in practice means generous line spacing. Collapsible groups can work, but only if the heading itself is obviously tappable. A footer that hides everything behind closed toggles just adds taps.</p>
+<p>Check contrast too. Light gray text on a dark footer often fails basic contrast checks.</p>
+<h2 id="what-to-leave-out">What to leave out</h2>
+<p>Directory footers collect clutter over time. Common items that can usually go:</p>
+<ul><li>Long blocks of keyword text written for search engines</li><li>Full lists of every city or category you cover</li><li>Social icons for accounts you no longer post on</li><li>Newsletter boxes that nobody signs up for</li></ul>
+<p>The keyword block is the one to remove first. A paragraph stuffed with "best plumber in" phrases helps no visitor and makes the whole site feel less careful.</p>
+<h2 id="keep-the-footer-consistent-across-templates">Keep the footer consistent across templates</h2>
+<p>Directories usually have several templates: homepage, county page, city page, category page, single listing page. The footer should look the same on all of them, even when the links inside it change. Visitors learn where things are, and a footer that moves its correction link around from page to page makes that harder.</p>
+<p>A sensible pattern is a fixed outer structure with one changing block. The trust links stay identical everywhere, while the "nearby" block changes with the page.</p>
+<p>When you review your templates, look at the footer on a real phone after scrolling a long page, not in a design tool. More ideas on directory layout and usability are collected at <a href="https://1clickdirectorybuilder.design.blog/">the design notes for local directory websites</a>. If you build with 1 Click Directory Builder, the county and city pages it creates from a Google Maps export give you the structure to fill a nearby block like this from your own data.</p>
+<h2 id="questions-about-directory-footers">Questions about directory footers</h2>
+<h3>Should the footer repeat the main navigation menu?</h3>
+<p>Only partly. Repeating the top menu word for word adds little. It is more useful to show links the top menu does not have room for, such as nearby cities and the correction request page.</p>
+<h3>How many links should a directory footer have?</h3>
+<p>There is no fixed number, but a phone test settles it. If the footer takes more than two or three screen heights to scroll past on a phone, it has too many links. Cut the groups visitors are least likely to use.</p>
+<h3>Is it fine to put the contact form in the footer?</h3>
+<p>A full form in the footer usually gets in the way. A short link to the contact page works better, along with a plain email address for people who prefer to write directly.</p>
+<div class="related"><b>More from Directory Design and Copy Notes</b><ul><li><a href="../pace-a-long-category-page-like-a-film-editor/">Pacing a Long Directory Category Page Like a Film Editor</a></li><li><a href="../choose-illustrations-instead-of-stock-photos/">Choosing Illustrations Instead of Stock Photos for a Niche Directory</a></li><li><a href="../crop-listing-photos-so-directory-cards-line-up/">Cropping Listing Photos So Directory Cards Line Up</a></li><li><a href="../write-map-popup-text-for-directory-listings/">What to Write in the Map Popup for Each Directory Listing</a></li></ul></div></div></article><footer><div class="wrap">© 2026 1 Click Directory Builder · <a href="../../">Directory Design and Copy Notes</a></div></footer>
+</body></html>
