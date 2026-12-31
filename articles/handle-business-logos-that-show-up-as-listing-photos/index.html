@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Handling Business Logos That Show Up as Listing Photos</title><meta name="description" content="Many Google Maps listings use a logo as their main photo. How to spot them in your export and design listing cards that show logos and photos without clashing."><link rel="canonical" href="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/handle-business-logos-that-show-up-as-listing-photos/">
+<meta property="og:type" content="website"><meta property="og:title" content="Handling Business Logos That Show Up as Listing Photos"><meta property="og:description" content="Many Google Maps listings use a logo as their main photo. How to spot them in your export and design listing cards that show logos and photos without clashing."><meta property="og:url" content="https://sbdmarketing.github.io/1clickdirectorybuilder/articles/handle-business-logos-that-show-up-as-listing-photos/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ea580c'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='white'%3E1C%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#111827;--accent:#ea580c;--soft:#fff4ec;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Handling Business Logos That Show Up as Listing Photos", "description": "Many Google Maps listings use a logo as their main photo. How to spot them in your export and design listing cards that show logos and photos without clashing.", "datePublished": "2026-12-30", "mainEntityOfPage": "https://sbdmarketing.github.io/1clickdirectorybuilder/articles/handle-business-logos-that-show-up-as-listing-photos/", "author": {"@type": "Organization", "name": "1 Click Directory Builder"}, "publisher": {"@type": "Organization", "name": "1 Click Directory Builder"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">1C</span>Directory Design and Copy Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Directory Design and Copy Notes</a></div><h1>Handling Business Logos That Show Up as Listing Photos</h1>
+<div class="byline">1 Click Directory Builder · December 30, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#why-logos-end-up-in-the-photo-slot">Why logos end up in the photo slot</a></li><li><a href="#spotting-logo-images-before-you-design">Spotting logo images before you design</a></li><li><a href="#two-treatments-one-card-shape">Two treatments, one card shape</a></li><li><a href="#logos-on-top-of-photos">Logos on top of photos</a></li><li><a href="#when-to-use-the-logo-somewhere-else">When to use the logo somewhere else</a></li><li><a href="#keeping-it-consistent-after-a-refresh">Keeping it consistent after a refresh</a></li><li><a href="#questions-about-logos-as-listing-photos">Questions about logos as listing photos</a></li></ol></nav>
+<p>When you build a directory from a Google Maps export, the first image for each business is often whatever the owner uploaded first or whatever Google picked. For a lot of small businesses that image is a logo. A plumber with a great-looking work van might still end up with a square logo on a white background, stretched into a wide frame or cropped so the name is cut in half.</p>
+<p>It looks minor until you see a category page with forty cards on it. Half show storefronts and job photos, the other half show logos of every shape, and the page starts to feel like a pile of business cards dumped on a table. This note covers how to find the logo images in your data and how to design a card that handles both kinds of image calmly.</p>
+<h2 id="why-logos-end-up-in-the-photo-slot">Why logos end up in the photo slot</h2>
+<p>An export from Outscraper, Apify or any scraper usually gives you one main image URL per listing, sometimes with a few extra photo URLs. The export has no reliable label telling you whether that image is a photo or a logo. Owners upload logos because Google Business Profile asks for one, and in some cases the logo becomes the image that appears first.</p>
+<p>So you inherit a mix. Some rows have a wide photo of a shopfront, others have a tiny square logo. A few have a logo stamped on top of a photo, which is the hardest case to design around.</p>
+<h2 id="spotting-logo-images-before-you-design">Spotting logo images before you design</h2>
+<p>You do not need a perfect classifier. A rough sort is enough to decide which treatment each card gets, and a few signals work well together:</p>
+<ul><li>The image is square or close to square, while most real photos in your export are wider than they are tall.</li><li>The file is small in pixel size.</li><li>Large areas of a single flat color, usually white or transparent, fill the image.</li><li>The same image URL appears on several listings, which happens with franchise logos.</li></ul>
+<p>Check a sample of fifty or so by eye after you apply the rules. You will find a few false matches, such as a close-up product photo on a white background, and you can adjust from there. Keep a manual override column in your data so you can fix the odd case without rewriting the rule.</p>
+<h2 id="two-treatments-one-card-shape">Two treatments, one card shape</h2>
+<p>The mistake to avoid is letting each image decide the shape of its own card. Pick one card size and give it two ways of showing an image.</p>
+<p>For photos, fill the image area and crop from the center with object-fit set to cover. This is what most directory themes already do.</p>
+<p>For logos, never crop. Place the logo inside the same image area with object-fit set to contain, add generous padding, and put it on a soft neutral background drawn from your site palette. The logo then sits in a frame of the same size as the photos around it, so the grid stays even. A light gray or a pale tint of your accent color works better than pure white, because many logos already have a white background and the edge of the image would otherwise disappear.</p>
+<p>Keep the logo small enough that it reads as a mark rather than a poster. Something around half the height of the image area usually looks deliberate.</p>
+<h2 id="logos-on-top-of-photos">Logos on top of photos</h2>
+<p>Some owners upload a photo with their logo in a corner, or a flyer-style image with text all over it. Cropping these with cover can slice through the text and leave fragments like "ING AND HEAT" along the edge.</p>
+<p>If your rules flag an image as busy with text, treat it like a logo and use contain on a neutral background. You lose a little of the photo, but you avoid broken words. Visitors notice cut-off text far more than they notice a smaller image.</p>
+<h2 id="when-to-use-the-logo-somewhere-else">When to use the logo somewhere else</h2>
+<p>On a single business page you have more room. If the listing has both a logo and at least one real photo among its extra images, use the photo as the large header image and show the logo as a small mark next to the business name. That arrangement matches how most people expect a business page to look and gives the logo a job it suits.</p>
+<p>On listing cards, one image is plenty. Choose the photo when you have one and fall back to the logo treatment when you don't. If there is no image at all, you need a third state, and <a href="https://www.tumblr.com/1clickdirectorybuilder/835470237618094080/choosing-placeholder-images-for-directory-listings">these notes on placeholder images for listings without photos</a> cover that case.</p>
+<h2 id="keeping-it-consistent-after-a-refresh">Keeping it consistent after a refresh</h2>
+<p>Images change when you re-export. A business that had a logo last quarter may now have a storefront photo, and the reverse happens too. Run your logo detection on every refresh rather than storing the result once. Keep the manual overrides, but log when an override points at an image URL that no longer exists so you can clear it.</p>
+<p>It also helps to look at one dense category page after every rebuild. Scroll it on a phone. If the cards look like they belong to the same site, the rules are working.</p>
+<p>More practical ideas are on <a href="https://1clickdirectorybuilder.photo.blog/">a blog about photos and images for directory sites</a>. When you are setting up a new site, 1 Click Directory Builder turns a Google Maps export into a complete directory, so most of your design time can go into details like these.</p>
+<h2 id="questions-about-logos-as-listing-photos">Questions about logos as listing photos</h2>
+<h3>Should I remove logo images from the directory?</h3>
+<p>Usually no. A logo still helps people recognize a business they already know. The goal is to present it calmly in a frame that matches the photos, so the page stays even.</p>
+<h3>Can I ask businesses for a better photo?</h3>
+<p>Yes, and many owners are glad to send one. Give them a clear size and shape, and explain that the photo will appear on listing cards. Store submitted photos separately so a data refresh does not overwrite them.</p>
+<h3>What background color works best behind logos?</h3>
+<p>A pale neutral or a light tint of your accent color. Avoid pure white, because many logos have white edges, and avoid strong colors that compete with the logo itself.</p>
+<div class="related"><b>More from Directory Design and Copy Notes</b><ul><li><a href="../write-the-line-that-explains-how-listings-are-sorted/">Writing the Line That Explains How Your Listings Are Sorted</a></li><li><a href="../use-white-space-on-dense-directory-category-pages/">Using White Space to Make Dense Directory Category Pages Readable</a></li><li><a href="../catch-continuity-errors-across-directory-pages/">Catching Continuity Errors Across Your Directory's Pages</a></li><li><a href="../use-one-accent-color-across-a-niche-directory/">Using One Accent Color Across Every Page of a Niche Directory</a></li></ul></div></div></article><footer><div class="wrap">© 2026 1 Click Directory Builder · <a href="../../">Directory Design and Copy Notes</a></div></footer>
+</body></html>
